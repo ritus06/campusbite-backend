@@ -60,6 +60,6 @@ app.patch('/api/orders/:orderId', (req, res) => {
     res.json(order);
 });
 
-server.listen(5000, () => {
+server.listen(process.env.PORT || 5000, () => {
     console.log('Backend server running on http://localhost:5000');
 });
